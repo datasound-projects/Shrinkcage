@@ -304,6 +304,2181 @@
       },
       "diagnostics": [],
       "previousVersion": null
+    },
+    {
+      "schemaVersion": 1,
+      "id": "headroom",
+      "entry": {
+        "id": "headroom",
+        "name": "headroom",
+        "summary": "Compress tool outputs, logs, files, and RAG chunks before they reach the LLM. 20% fewer tokens for coding agents, 60-95% fewer tokens for JSON, same answers. Library, proxy, MCP server.",
+        "category": "output-optimization",
+        "tags": [],
+        "role": "direct",
+        "source": {
+          "repository": "headroomlabs-ai/headroom",
+          "repositoryId": 1129940957,
+          "url": "https://github.com/headroomlabs-ai/headroom",
+          "documentation": "https://docs.headroomlabs.ai/docs",
+          "licenseUrl": "https://github.com/headroomlabs-ai/headroom/blob/main/LICENSE",
+          "readmeUrl": "https://github.com/headroomlabs-ai/headroom/blob/main/README.md",
+          "readmeSha": "9752d595596e19aab55a9e920f6207ac28ac5fa1",
+          "forkOf": null
+        },
+        "license": {
+          "expression": "Apache-2.0",
+          "family": "open-source",
+          "notes": "License metadata describes the upstream project, not an audit or a change to Shrinkcage licensing."
+        },
+        "upstream": {
+          "version": "v0.45.0",
+          "releaseUrl": "https://github.com/headroomlabs-ai/headroom/releases/tag/v0.45.0",
+          "releasedAt": "2026-11-22T01:25:35Z",
+          "pushedAt": "2026-11-30T18:24:21Z",
+          "checkedAt": "2026-11-30T19:14:46.481Z",
+          "archived": false,
+          "issues": 353,
+          "ci": "https://github.com/headroomlabs-ai/headroom/actions/runs/46483937101",
+          "history": [
+            {
+              "version": "v0.45.0",
+              "url": "https://github.com/headroomlabs-ai/headroom/releases/tag/v0.45.0",
+              "publishedAt": "2026-11-22T01:25:35Z"
+            },
+            {
+              "version": "v0.44.0",
+              "url": "https://github.com/headroomlabs-ai/headroom/releases/tag/v0.44.0",
+              "publishedAt": "2026-11-10T01:58:31Z"
+            },
+            {
+              "version": "v0.43.1",
+              "url": "https://github.com/headroomlabs-ai/headroom/releases/tag/v0.43.1",
+              "publishedAt": "2026-11-05T19:34:01Z"
+            },
+            {
+              "version": "v0.43.0",
+              "url": "https://github.com/headroomlabs-ai/headroom/releases/tag/v0.43.0",
+              "publishedAt": "2026-11-05T18:36:48Z"
+            },
+            {
+              "version": "v0.42.0",
+              "url": "https://github.com/headroomlabs-ai/headroom/releases/tag/v0.42.0",
+              "publishedAt": "2026-10-26T23:03:53Z"
+            }
+          ]
+        },
+        "packages": [
+          {
+            "registry": "pypi",
+            "name": "headroom-ai",
+            "version": "0.45.0",
+            "url": "https://pypi.org/project/headroom-ai/",
+            "repositoryMatches": true,
+            "integrity": "8a7d039f3f99664b9f8518e1dcb966363d67c75e33a8f28e08c8f2ebc50f2f19",
+            "checkedAt": "2026-11-30T19:14:41.899Z"
+          }
+        ],
+        "compatibility": {
+          "agents": [
+            {
+              "id": "codex",
+              "support": "documented",
+              "notes": "Extracted from upstream README text; no local activation, account or version compatibility is implied."
+            },
+            {
+              "id": "claude",
+              "support": "documented",
+              "notes": "Extracted from upstream README text; no local activation, account or version compatibility is implied."
+            }
+          ],
+          "platforms": [
+            "darwin",
+            "linux",
+            "win32"
+          ],
+          "architectures": [],
+          "billing": {
+            "subscription": "unknown",
+            "api": "unknown"
+          },
+          "mechanisms": [
+            "mcp"
+          ],
+          "dependencies": [],
+          "conflicts": [],
+          "isolation": "unknown",
+          "requirements": [
+            "Review documented installation and permissions before local registration."
+          ],
+          "limitations": [
+            "Documented mentions are not independently tested client or platform support.",
+            "Billing and session isolation are unknown until a reviewed adapter validates them."
+          ]
+        },
+        "integration": {
+          "adapterId": null,
+          "capabilities": [
+            "catalog",
+            "guided-install"
+          ],
+          "executables": [],
+          "minVersion": null,
+          "maxMajor": null
+        },
+        "security": {
+          "permissions": [
+            "Not independently audited"
+          ],
+          "network": "Upstream network behavior requires review; discovery does not run its code.",
+          "warnings": [
+            "No executable, install script or candidate code was executed."
+          ],
+          "advisories": {
+            "state": "checked",
+            "count": 2,
+            "checkedAt": "2026-11-30T19:14:46.746Z",
+            "url": "https://github.com/headroomlabs-ai/headroom/security/advisories"
+          },
+          "dependencyAudit": "not-performed"
+        },
+        "evidence": {
+          "references": [
+            {
+              "label": "Canonical repository metadata",
+              "url": "https://github.com/headroomlabs-ai/headroom",
+              "kind": "repository",
+              "observedAt": "2026-11-30T19:14:46.077Z"
+            },
+            {
+              "label": "Upstream README",
+              "url": "https://github.com/headroomlabs-ai/headroom/blob/main/README.md",
+              "kind": "documentation",
+              "observedAt": "2026-11-30T19:14:46.364Z"
+            },
+            {
+              "label": "pypi package provenance: headroom-ai",
+              "url": "https://pypi.org/project/headroom-ai/",
+              "kind": "package",
+              "observedAt": "2026-11-30T19:14:41.899Z"
+            }
+          ],
+          "benchmarks": [
+            {
+              "kind": "not-measured",
+              "summary": "Discovery does not establish token savings, task quality or API expenditure improvements.",
+              "url": "https://docs.headroomlabs.ai/docs",
+              "methodology": "No task benchmark was executed.",
+              "limitations": [
+                "Do not infer savings from installation, popularity or an upstream description."
+              ]
+            }
+          ],
+          "gates": [
+            {
+              "id": 1,
+              "name": "Identity & provenance",
+              "status": "passed",
+              "method": "static-metadata",
+              "summary": "Canonical upstream identity, pinned documentation and license provenance are recorded. Package provenance is separate.",
+              "references": [
+                "https://github.com/headroomlabs-ai/headroom",
+                "https://github.com/headroomlabs-ai/headroom/blob/main/LICENSE"
+              ]
+            },
+            {
+              "id": 2,
+              "name": "Optimization relevance",
+              "status": "passed",
+              "method": "upstream-documentation",
+              "summary": "Direct optimization relevance is recorded; candidate classification still requires maintainer review.",
+              "references": [
+                "https://docs.headroomlabs.ai/docs"
+              ]
+            },
+            {
+              "id": 3,
+              "name": "Maintenance & reliability",
+              "status": "partial",
+              "method": "static-metadata",
+              "summary": "Release and activity observations are recorded. Issue counts and popularity do not prove responsiveness, safety or quality.",
+              "references": [
+                "https://github.com/headroomlabs-ai/headroom"
+              ]
+            },
+            {
+              "id": 4,
+              "name": "Security & supply chain",
+              "status": "partial",
+              "method": "static-metadata",
+              "summary": "Static source, license and declared permissions checked. Advisory visibility is recorded; transitive dependencies and installation behavior have not been independently audited.",
+              "references": [
+                "https://github.com/headroomlabs-ai/headroom"
+              ]
+            },
+            {
+              "id": 5,
+              "name": "Functional validation",
+              "status": "partial",
+              "method": "upstream-documentation",
+              "summary": "Documented interfaces only. No candidate executable or installer was run by discovery.",
+              "references": [
+                "https://docs.headroomlabs.ai/docs"
+              ]
+            },
+            {
+              "id": 6,
+              "name": "Compatibility",
+              "status": "partial",
+              "method": "upstream-documentation",
+              "summary": "Documented clients and platform restrictions are separate from local version checks, native login and session isolation. Unknown values are retained.",
+              "references": [
+                "https://docs.headroomlabs.ai/docs"
+              ]
+            },
+            {
+              "id": 7,
+              "name": "Optimization evidence",
+              "status": "partial",
+              "method": "upstream-documentation",
+              "summary": "Upstream resource claims are attributed and qualified. No cross-tool additive or independent causal savings claim is made.",
+              "references": [
+                "https://docs.headroomlabs.ai/docs"
+              ]
+            },
+            {
+              "id": 8,
+              "name": "Maintainer publication",
+              "status": "unavailable",
+              "method": "unavailable",
+              "summary": "Discovery cannot grant official approval. A documented maintainer review and repository publication are required.",
+              "references": [
+                "https://github.com/headroomlabs-ai/headroom"
+              ]
+            }
+          ]
+        },
+        "trust": {
+          "state": "under_review",
+          "reviewedAt": null,
+          "reviewer": null,
+          "scope": "candidate",
+          "reviewedVersion": null,
+          "decision": "Automatically collected candidate; official publication requires maintainer review.",
+          "limitations": [
+            "Not approved by Shrinkcage."
+          ]
+        }
+      },
+      "discoveredAt": "2026-11-30T19:14:45.752Z",
+      "lastCheckedAt": "2026-11-30T19:14:45.752Z",
+      "sources": [
+        "scheduled-discovery"
+      ],
+      "classification": {
+        "category": "output-optimization",
+        "confidence": "heuristic",
+        "reasons": [
+          "Command or tool-output reduction is described.",
+          "Deterministic extraction is candidate evidence, not official approval."
+        ]
+      },
+      "diagnostics": [],
+      "previousVersion": "v0.42.0",
+      "adapterProposal": {
+        "template": "review-required",
+        "manifest": null,
+        "diagnostics": [
+          "No reviewed declarative adapter manifest found. Interface claims and implementation require review; no CLI flags were guessed."
+        ]
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "rtk",
+      "entry": {
+        "id": "rtk",
+        "name": "rtk",
+        "summary": "CLI proxy that reduces LLM token consumption by 60-90% on common dev commands. Single Rust binary, zero dependencies",
+        "category": "output-optimization",
+        "tags": [],
+        "role": "direct",
+        "source": {
+          "repository": "rtk-ai/rtk",
+          "repositoryId": 1139971460,
+          "url": "https://github.com/rtk-ai/rtk",
+          "documentation": "https://www.rtk-ai.app/",
+          "licenseUrl": "https://github.com/rtk-ai/rtk/blob/develop/LICENSE",
+          "readmeUrl": "https://github.com/rtk-ai/rtk/blob/develop/README.md",
+          "readmeSha": "2d5bca0ac3a219051d3c21ae3997f49ec2dba11b",
+          "forkOf": null
+        },
+        "license": {
+          "expression": "Apache-2.0",
+          "family": "open-source",
+          "notes": "License metadata describes the upstream project, not an audit or a change to Shrinkcage licensing."
+        },
+        "upstream": {
+          "version": "v1.3.0",
+          "releaseUrl": "https://github.com/rtk-ai/rtk/releases/tag/v1.3.0",
+          "releasedAt": "2026-11-30T08:01:25Z",
+          "pushedAt": "2026-11-30T15:26:09Z",
+          "checkedAt": "2026-11-30T19:14:47.892Z",
+          "archived": false,
+          "issues": 1710,
+          "ci": "https://github.com/rtk-ai/rtk/actions/runs/46466420501",
+          "history": [
+            {
+              "version": "v1.3.0",
+              "url": "https://github.com/rtk-ai/rtk/releases/tag/v1.3.0",
+              "publishedAt": "2026-11-30T08:01:25Z"
+            },
+            {
+              "version": "dev-1.3.1-rc.708",
+              "url": "https://github.com/rtk-ai/rtk/releases/tag/dev-1.3.1-rc.708",
+              "publishedAt": "2026-11-30T15:26:09Z"
+            },
+            {
+              "version": "dev-1.3.1-rc.707",
+              "url": "https://github.com/rtk-ai/rtk/releases/tag/dev-1.3.1-rc.707",
+              "publishedAt": "2026-11-30T12:50:45Z"
+            },
+            {
+              "version": "dev-1.3.1-rc.704",
+              "url": "https://github.com/rtk-ai/rtk/releases/tag/dev-1.3.1-rc.704",
+              "publishedAt": "2026-11-30T10:28:07Z"
+            },
+            {
+              "version": "dev-1.3.0-rc.701",
+              "url": "https://github.com/rtk-ai/rtk/releases/tag/dev-1.3.0-rc.701",
+              "publishedAt": "2026-11-29T12:34:57Z"
+            }
+          ]
+        },
+        "packages": [],
+        "compatibility": {
+          "agents": [
+            {
+              "id": "codex",
+              "support": "documented",
+              "notes": "Extracted from upstream README text; no local activation, account or version compatibility is implied."
+            },
+            {
+              "id": "claude",
+              "support": "documented",
+              "notes": "Extracted from upstream README text; no local activation, account or version compatibility is implied."
+            }
+          ],
+          "platforms": [
+            "darwin",
+            "linux",
+            "win32"
+          ],
+          "architectures": [],
+          "billing": {
+            "subscription": "unknown",
+            "api": "unknown"
+          },
+          "mechanisms": [
+            "mcp"
+          ],
+          "dependencies": [],
+          "conflicts": [],
+          "isolation": "unknown",
+          "requirements": [
+            "Review documented installation and permissions before local registration."
+          ],
+          "limitations": [
+            "Documented mentions are not independently tested client or platform support.",
+            "Billing and session isolation are unknown until a reviewed adapter validates them."
+          ]
+        },
+        "integration": {
+          "adapterId": null,
+          "capabilities": [
+            "catalog",
+            "guided-install"
+          ],
+          "executables": [],
+          "minVersion": null,
+          "maxMajor": null
+        },
+        "security": {
+          "permissions": [
+            "Not independently audited"
+          ],
+          "network": "Upstream network behavior requires review; discovery does not run its code.",
+          "warnings": [
+            "No executable, install script or candidate code was executed."
+          ],
+          "advisories": {
+            "state": "checked",
+            "count": 3,
+            "checkedAt": "2026-11-30T19:14:48.211Z",
+            "url": "https://github.com/rtk-ai/rtk/security/advisories"
+          },
+          "dependencyAudit": "not-performed"
+        },
+        "evidence": {
+          "references": [
+            {
+              "label": "Canonical repository metadata",
+              "url": "https://github.com/rtk-ai/rtk",
+              "kind": "repository",
+              "observedAt": "2026-11-30T19:14:47.511Z"
+            },
+            {
+              "label": "Upstream README",
+              "url": "https://github.com/rtk-ai/rtk/blob/develop/README.md",
+              "kind": "documentation",
+              "observedAt": "2026-11-30T19:14:47.810Z"
+            }
+          ],
+          "benchmarks": [
+            {
+              "kind": "not-measured",
+              "summary": "Discovery does not establish token savings, task quality or API expenditure improvements.",
+              "url": "https://www.rtk-ai.app/",
+              "methodology": "No task benchmark was executed.",
+              "limitations": [
+                "Do not infer savings from installation, popularity or an upstream description."
+              ]
+            }
+          ],
+          "gates": [
+            {
+              "id": 1,
+              "name": "Identity & provenance",
+              "status": "passed",
+              "method": "static-metadata",
+              "summary": "Canonical upstream identity, pinned documentation and license provenance are recorded. Package provenance is separate.",
+              "references": [
+                "https://github.com/rtk-ai/rtk",
+                "https://github.com/rtk-ai/rtk/blob/develop/LICENSE"
+              ]
+            },
+            {
+              "id": 2,
+              "name": "Optimization relevance",
+              "status": "passed",
+              "method": "upstream-documentation",
+              "summary": "Direct optimization relevance is recorded; candidate classification still requires maintainer review.",
+              "references": [
+                "https://www.rtk-ai.app/"
+              ]
+            },
+            {
+              "id": 3,
+              "name": "Maintenance & reliability",
+              "status": "partial",
+              "method": "static-metadata",
+              "summary": "Release and activity observations are recorded. Issue counts and popularity do not prove responsiveness, safety or quality.",
+              "references": [
+                "https://github.com/rtk-ai/rtk"
+              ]
+            },
+            {
+              "id": 4,
+              "name": "Security & supply chain",
+              "status": "partial",
+              "method": "static-metadata",
+              "summary": "Static source, license and declared permissions checked. Advisory visibility is recorded; transitive dependencies and installation behavior have not been independently audited.",
+              "references": [
+                "https://github.com/rtk-ai/rtk"
+              ]
+            },
+            {
+              "id": 5,
+              "name": "Functional validation",
+              "status": "partial",
+              "method": "upstream-documentation",
+              "summary": "Documented interfaces only. No candidate executable or installer was run by discovery.",
+              "references": [
+                "https://www.rtk-ai.app/"
+              ]
+            },
+            {
+              "id": 6,
+              "name": "Compatibility",
+              "status": "partial",
+              "method": "upstream-documentation",
+              "summary": "Documented clients and platform restrictions are separate from local version checks, native login and session isolation. Unknown values are retained.",
+              "references": [
+                "https://www.rtk-ai.app/"
+              ]
+            },
+            {
+              "id": 7,
+              "name": "Optimization evidence",
+              "status": "partial",
+              "method": "upstream-documentation",
+              "summary": "Upstream resource claims are attributed and qualified. No cross-tool additive or independent causal savings claim is made.",
+              "references": [
+                "https://www.rtk-ai.app/"
+              ]
+            },
+            {
+              "id": 8,
+              "name": "Maintainer publication",
+              "status": "unavailable",
+              "method": "unavailable",
+              "summary": "Discovery cannot grant official approval. A documented maintainer review and repository publication are required.",
+              "references": [
+                "https://github.com/rtk-ai/rtk"
+              ]
+            }
+          ]
+        },
+        "trust": {
+          "state": "under_review",
+          "reviewedAt": null,
+          "reviewer": null,
+          "scope": "candidate",
+          "reviewedVersion": null,
+          "decision": "Automatically collected candidate; official publication requires maintainer review.",
+          "limitations": [
+            "Not approved by Shrinkcage."
+          ]
+        }
+      },
+      "discoveredAt": "2026-11-30T19:14:47.195Z",
+      "lastCheckedAt": "2026-11-30T19:14:47.195Z",
+      "sources": [
+        "scheduled-discovery"
+      ],
+      "classification": {
+        "category": "output-optimization",
+        "confidence": "heuristic",
+        "reasons": [
+          "Command or tool-output reduction is described.",
+          "Deterministic extraction is candidate evidence, not official approval."
+        ]
+      },
+      "diagnostics": [],
+      "previousVersion": "v1.1.0",
+      "adapterProposal": {
+        "template": "review-required",
+        "manifest": null,
+        "diagnostics": [
+          "No reviewed declarative adapter manifest found. Interface claims and implementation require review; no CLI flags were guessed."
+        ]
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "serena",
+      "entry": {
+        "id": "serena",
+        "name": "serena",
+        "summary": "A powerful MCP toolkit for coding, providing semantic retrieval and editing capabilities  - the IDE for your agent",
+        "category": "semantic-retrieval",
+        "tags": [],
+        "role": "direct",
+        "source": {
+          "repository": "oraios/serena",
+          "repositoryId": 953683578,
+          "url": "https://github.com/oraios/serena",
+          "documentation": "https://oraios.github.io/serena",
+          "licenseUrl": "https://github.com/oraios/serena/blob/main/LICENSE",
+          "readmeUrl": "https://github.com/oraios/serena/blob/main/README.md",
+          "readmeSha": "3370ac7db89c5d89599f869335056e35210058a1",
+          "forkOf": null
+        },
+        "license": {
+          "expression": "GPL-3.0-or-later; MIT components",
+          "family": "open-source",
+          "notes": "The Serena application is GPL-3.0-or-later; SolidLSP is MIT. The upstream overview explains combined distributions."
+        },
+        "upstream": {
+          "version": "v2.1.0",
+          "releaseUrl": "https://github.com/oraios/serena/releases/tag/v2.1.0",
+          "releasedAt": "2026-10-19T17:30:43Z",
+          "pushedAt": "2026-11-27T15:52:21Z",
+          "checkedAt": "2026-11-30T19:14:49.570Z",
+          "archived": false,
+          "issues": 153,
+          "ci": "https://github.com/oraios/serena/actions/runs/46371343523",
+          "history": [
+            {
+              "version": "v2.1.0",
+              "url": "https://github.com/oraios/serena/releases/tag/v2.1.0",
+              "publishedAt": "2026-10-19T17:30:43Z"
+            },
+            {
+              "version": "v2.0.0",
+              "url": "https://github.com/oraios/serena/releases/tag/v2.0.0",
+              "publishedAt": "2026-10-13T12:25:45Z"
+            },
+            {
+              "version": "v1.7.0",
+              "url": "https://github.com/oraios/serena/releases/tag/v1.7.0",
+              "publishedAt": "2026-08-09T18:38:06Z"
+            },
+            {
+              "version": "v1.6.1",
+              "url": "https://github.com/oraios/serena/releases/tag/v1.6.1",
+              "publishedAt": "2026-07-21T15:40:54Z"
+            },
+            {
+              "version": "v1.6.0",
+              "url": "https://github.com/oraios/serena/releases/tag/v1.6.0",
+              "publishedAt": "2026-07-16T11:58:20Z"
+            }
+          ]
+        },
+        "packages": [
+          {
+            "registry": "pypi",
+            "name": "serena-agent",
+            "version": "2.1.0",
+            "url": "https://pypi.org/project/serena-agent/",
+            "repositoryMatches": true,
+            "integrity": "cc6ae542c39b4de5d98cdf35a4ceb0b551f316c5f22e9d0f0b0c5f35d6b95d87",
+            "checkedAt": "2026-11-30T19:14:41.908Z"
+          }
+        ],
+        "compatibility": {
+          "agents": [
+            {
+              "id": "codex",
+              "support": "documented",
+              "notes": "Extracted from upstream README text; no local activation, account or version compatibility is implied."
+            },
+            {
+              "id": "claude",
+              "support": "documented",
+              "notes": "Extracted from upstream README text; no local activation, account or version compatibility is implied."
+            }
+          ],
+          "platforms": [],
+          "architectures": [],
+          "billing": {
+            "subscription": "unknown",
+            "api": "unknown"
+          },
+          "mechanisms": [
+            "mcp"
+          ],
+          "dependencies": [],
+          "conflicts": [],
+          "isolation": "unknown",
+          "requirements": [
+            "Review documented installation and permissions before local registration."
+          ],
+          "limitations": [
+            "Documented mentions are not independently tested client or platform support.",
+            "Billing and session isolation are unknown until a reviewed adapter validates them."
+          ]
+        },
+        "integration": {
+          "adapterId": null,
+          "capabilities": [
+            "catalog",
+            "guided-install"
+          ],
+          "executables": [],
+          "minVersion": null,
+          "maxMajor": null
+        },
+        "security": {
+          "permissions": [
+            "Not independently audited"
+          ],
+          "network": "Upstream network behavior requires review; discovery does not run its code.",
+          "warnings": [
+            "No executable, install script or candidate code was executed."
+          ],
+          "advisories": {
+            "state": "checked",
+            "count": 3,
+            "checkedAt": "2026-11-30T19:14:49.959Z",
+            "url": "https://github.com/oraios/serena/security/advisories"
+          },
+          "dependencyAudit": "not-performed"
+        },
+        "evidence": {
+          "references": [
+            {
+              "label": "Canonical repository metadata",
+              "url": "https://github.com/oraios/serena",
+              "kind": "repository",
+              "observedAt": "2026-11-30T19:14:49.220Z"
+            },
+            {
+              "label": "Upstream README",
+              "url": "https://github.com/oraios/serena/blob/main/README.md",
+              "kind": "documentation",
+              "observedAt": "2026-11-30T19:14:49.475Z"
+            },
+            {
+              "label": "pypi package provenance: serena-agent",
+              "url": "https://pypi.org/project/serena-agent/",
+              "kind": "package",
+              "observedAt": "2026-11-30T19:14:41.908Z"
+            }
+          ],
+          "benchmarks": [
+            {
+              "kind": "not-measured",
+              "summary": "Discovery does not establish token savings, task quality or API expenditure improvements.",
+              "url": "https://oraios.github.io/serena",
+              "methodology": "No task benchmark was executed.",
+              "limitations": [
+                "Do not infer savings from installation, popularity or an upstream description."
+              ]
+            }
+          ],
+          "gates": [
+            {
+              "id": 1,
+              "name": "Identity & provenance",
+              "status": "passed",
+              "method": "static-metadata",
+              "summary": "Canonical upstream identity, pinned documentation and license provenance are recorded. Package provenance is separate.",
+              "references": [
+                "https://github.com/oraios/serena",
+                "https://github.com/oraios/serena/blob/main/LICENSE"
+              ]
+            },
+            {
+              "id": 2,
+              "name": "Optimization relevance",
+              "status": "passed",
+              "method": "upstream-documentation",
+              "summary": "Direct optimization relevance is recorded; candidate classification still requires maintainer review.",
+              "references": [
+                "https://oraios.github.io/serena"
+              ]
+            },
+            {
+              "id": 3,
+              "name": "Maintenance & reliability",
+              "status": "partial",
+              "method": "static-metadata",
+              "summary": "Release and activity observations are recorded. Issue counts and popularity do not prove responsiveness, safety or quality.",
+              "references": [
+                "https://github.com/oraios/serena"
+              ]
+            },
+            {
+              "id": 4,
+              "name": "Security & supply chain",
+              "status": "partial",
+              "method": "static-metadata",
+              "summary": "Static source, license and declared permissions checked. Advisory visibility is recorded; transitive dependencies and installation behavior have not been independently audited.",
+              "references": [
+                "https://github.com/oraios/serena"
+              ]
+            },
+            {
+              "id": 5,
+              "name": "Functional validation",
+              "status": "partial",
+              "method": "upstream-documentation",
+              "summary": "Documented interfaces only. No candidate executable or installer was run by discovery.",
+              "references": [
+                "https://oraios.github.io/serena"
+              ]
+            },
+            {
+              "id": 6,
+              "name": "Compatibility",
+              "status": "partial",
+              "method": "upstream-documentation",
+              "summary": "Documented clients and platform restrictions are separate from local version checks, native login and session isolation. Unknown values are retained.",
+              "references": [
+                "https://oraios.github.io/serena"
+              ]
+            },
+            {
+              "id": 7,
+              "name": "Optimization evidence",
+              "status": "partial",
+              "method": "upstream-documentation",
+              "summary": "Upstream resource claims are attributed and qualified. No cross-tool additive or independent causal savings claim is made.",
+              "references": [
+                "https://oraios.github.io/serena"
+              ]
+            },
+            {
+              "id": 8,
+              "name": "Maintainer publication",
+              "status": "unavailable",
+              "method": "unavailable",
+              "summary": "Discovery cannot grant official approval. A documented maintainer review and repository publication are required.",
+              "references": [
+                "https://github.com/oraios/serena"
+              ]
+            }
+          ]
+        },
+        "trust": {
+          "state": "under_review",
+          "reviewedAt": null,
+          "reviewer": null,
+          "scope": "candidate",
+          "reviewedVersion": null,
+          "decision": "Automatically collected candidate; official publication requires maintainer review.",
+          "limitations": [
+            "Not approved by Shrinkcage."
+          ]
+        }
+      },
+      "discoveredAt": "2026-11-30T19:14:48.912Z",
+      "lastCheckedAt": "2026-11-30T19:14:48.912Z",
+      "sources": [
+        "scheduled-discovery"
+      ],
+      "classification": {
+        "category": "semantic-retrieval",
+        "confidence": "heuristic",
+        "reasons": [
+          "Code-aware navigation or retrieval is described.",
+          "Deterministic extraction is candidate evidence, not official approval."
+        ]
+      },
+      "diagnostics": [],
+      "previousVersion": "v2.1.0",
+      "adapterProposal": {
+        "template": "review-required",
+        "manifest": null,
+        "diagnostics": [
+          "No reviewed declarative adapter manifest found. Interface claims and implementation require review; no CLI flags were guessed."
+        ]
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "context-mode",
+      "entry": {
+        "id": "context-mode",
+        "name": "context-mode",
+        "summary": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
+        "category": "output-optimization",
+        "tags": [],
+        "role": "direct",
+        "source": {
+          "repository": "mksglu/context-mode",
+          "repositoryId": 1164477708,
+          "url": "https://github.com/mksglu/context-mode",
+          "documentation": "https://contextmode.ai/",
+          "licenseUrl": "https://github.com/mksglu/context-mode/blob/main/LICENSE",
+          "readmeUrl": "https://github.com/mksglu/context-mode/blob/main/README.md",
+          "readmeSha": "a86f86c013c09f47fc77e4761bf946b0772ab58c",
+          "forkOf": null
+        },
+        "license": {
+          "expression": "Elastic-2.0",
+          "family": "source-available",
+          "notes": "Source-available license with restrictions. This is not labeled OSI open source; review the upstream license."
+        },
+        "upstream": {
+          "version": "v2.2.4",
+          "releaseUrl": "https://github.com/mksglu/context-mode/releases/tag/v2.2.4",
+          "releasedAt": "2026-11-25T16:25:03Z",
+          "pushedAt": "2026-11-30T03:30:31Z",
+          "checkedAt": "2026-11-30T19:14:50.879Z",
+          "archived": false,
+          "issues": 13,
+          "ci": "https://github.com/mksglu/context-mode/actions/runs/46417725277",
+          "history": [
+            {
+              "version": "v2.2.4",
+              "url": "https://github.com/mksglu/context-mode/releases/tag/v2.2.4",
+              "publishedAt": "2026-11-25T16:25:03Z"
+            },
+            {
+              "version": "v2.2.3",
+              "url": "https://github.com/mksglu/context-mode/releases/tag/v2.2.3",
+              "publishedAt": "2026-11-24T20:33:06Z"
+            },
+            {
+              "version": "v2.2.2",
+              "url": "https://github.com/mksglu/context-mode/releases/tag/v2.2.2",
+              "publishedAt": "2026-11-22T18:19:09Z"
+            },
+            {
+              "version": "v2.2.1",
+              "url": "https://github.com/mksglu/context-mode/releases/tag/v2.2.1",
+              "publishedAt": "2026-11-17T17:11:43Z"
+            },
+            {
+              "version": "v2.2.0",
+              "url": "https://github.com/mksglu/context-mode/releases/tag/v2.2.0",
+              "publishedAt": "2026-11-14T15:54:28Z"
+            }
+          ]
+        },
+        "packages": [
+          {
+            "registry": "npm",
+            "name": "context-mode",
+            "version": "2.2.4",
+            "url": "https://www.npmjs.com/package/context-mode",
+            "repositoryMatches": true,
+            "integrity": "sha512-/1qxpxGH412BjqXIQAFxq6tUs7d2r6l114t88ByezIlB6GhvCncnrdCrtpXO+WSz4ZNuoySUgzZV/genvAJS9g==",
+            "checkedAt": "2026-11-30T19:14:41.936Z"
+          }
+        ],
+        "compatibility": {
+          "agents": [
+            {
+              "id": "codex",
+              "support": "documented",
+              "notes": "Extracted from upstream README text; no local activation, account or version compatibility is implied."
+            },
+            {
+              "id": "claude",
+              "support": "documented",
+              "notes": "Extracted from upstream README text; no local activation, account or version compatibility is implied."
+            }
+          ],
+          "platforms": [
+            "darwin",
+            "linux",
+            "win32"
+          ],
+          "architectures": [],
+          "billing": {
+            "subscription": "unknown",
+            "api": "unknown"
+          },
+          "mechanisms": [
+            "mcp"
+          ],
+          "dependencies": [],
+          "conflicts": [],
+          "isolation": "unknown",
+          "requirements": [
+            "Review documented installation and permissions before local registration."
+          ],
+          "limitations": [
+            "Documented mentions are not independently tested client or platform support.",
+            "Billing and session isolation are unknown until a reviewed adapter validates them."
+          ]
+        },
+        "integration": {
+          "adapterId": null,
+          "capabilities": [
+            "catalog",
+            "guided-install"
+          ],
+          "executables": [],
+          "minVersion": null,
+          "maxMajor": null
+        },
+        "security": {
+          "permissions": [
+            "Not independently audited"
+          ],
+          "network": "Upstream network behavior requires review; discovery does not run its code.",
+          "warnings": [
+            "No executable, install script or candidate code was executed."
+          ],
+          "advisories": {
+            "state": "checked",
+            "count": 0,
+            "checkedAt": "2026-11-30T19:14:51.012Z",
+            "url": "https://github.com/mksglu/context-mode/security/advisories"
+          },
+          "dependencyAudit": "not-performed"
+        },
+        "evidence": {
+          "references": [
+            {
+              "label": "Canonical repository metadata",
+              "url": "https://github.com/mksglu/context-mode",
+              "kind": "repository",
+              "observedAt": "2026-11-30T19:14:50.520Z"
+            },
+            {
+              "label": "Upstream README",
+              "url": "https://github.com/mksglu/context-mode/blob/main/README.md",
+              "kind": "documentation",
+              "observedAt": "2026-11-30T19:14:50.763Z"
+            },
+            {
+              "label": "npm package provenance: context-mode",
+              "url": "https://www.npmjs.com/package/context-mode",
+              "kind": "package",
+              "observedAt": "2026-11-30T19:14:41.936Z"
+            }
+          ],
+          "benchmarks": [
+            {
+              "kind": "not-measured",
+              "summary": "Discovery does not establish token savings, task quality or API expenditure improvements.",
+              "url": "https://contextmode.ai/",
+              "methodology": "No task benchmark was executed.",
+              "limitations": [
+                "Do not infer savings from installation, popularity or an upstream description."
+              ]
+            }
+          ],
+          "gates": [
+            {
+              "id": 1,
+              "name": "Identity & provenance",
+              "status": "passed",
+              "method": "static-metadata",
+              "summary": "Canonical upstream identity, pinned documentation and license provenance are recorded. Package provenance is separate.",
+              "references": [
+                "https://github.com/mksglu/context-mode",
+                "https://github.com/mksglu/context-mode/blob/main/LICENSE"
+              ]
+            },
+            {
+              "id": 2,
+              "name": "Optimization relevance",
+              "status": "passed",
+              "method": "upstream-documentation",
+              "summary": "Direct optimization relevance is recorded; candidate classification still requires maintainer review.",
+              "references": [
+                "https://contextmode.ai/"
+              ]
+            },
+            {
+              "id": 3,
+              "name": "Maintenance & reliability",
+              "status": "partial",
+              "method": "static-metadata",
+              "summary": "Release and activity observations are recorded. Issue counts and popularity do not prove responsiveness, safety or quality.",
+              "references": [
+                "https://github.com/mksglu/context-mode"
+              ]
+            },
+            {
+              "id": 4,
+              "name": "Security & supply chain",
+              "status": "partial",
+              "method": "static-metadata",
+              "summary": "Static source, license and declared permissions checked. Advisory visibility is recorded; transitive dependencies and installation behavior have not been independently audited.",
+              "references": [
+                "https://github.com/mksglu/context-mode"
+              ]
+            },
+            {
+              "id": 5,
+              "name": "Functional validation",
+              "status": "partial",
+              "method": "upstream-documentation",
+              "summary": "Documented interfaces only. No candidate executable or installer was run by discovery.",
+              "references": [
+                "https://contextmode.ai/"
+              ]
+            },
+            {
+              "id": 6,
+              "name": "Compatibility",
+              "status": "partial",
+              "method": "upstream-documentation",
+              "summary": "Documented clients and platform restrictions are separate from local version checks, native login and session isolation. Unknown values are retained.",
+              "references": [
+                "https://contextmode.ai/"
+              ]
+            },
+            {
+              "id": 7,
+              "name": "Optimization evidence",
+              "status": "partial",
+              "method": "upstream-documentation",
+              "summary": "Upstream resource claims are attributed and qualified. No cross-tool additive or independent causal savings claim is made.",
+              "references": [
+                "https://contextmode.ai/"
+              ]
+            },
+            {
+              "id": 8,
+              "name": "Maintainer publication",
+              "status": "unavailable",
+              "method": "unavailable",
+              "summary": "Discovery cannot grant official approval. A documented maintainer review and repository publication are required.",
+              "references": [
+                "https://github.com/mksglu/context-mode"
+              ]
+            }
+          ]
+        },
+        "trust": {
+          "state": "under_review",
+          "reviewedAt": null,
+          "reviewer": null,
+          "scope": "candidate",
+          "reviewedVersion": null,
+          "decision": "Automatically collected candidate; official publication requires maintainer review.",
+          "limitations": [
+            "Not approved by Shrinkcage."
+          ]
+        }
+      },
+      "discoveredAt": "2026-11-30T19:14:50.204Z",
+      "lastCheckedAt": "2026-11-30T19:14:50.204Z",
+      "sources": [
+        "scheduled-discovery"
+      ],
+      "classification": {
+        "category": "output-optimization",
+        "confidence": "heuristic",
+        "reasons": [
+          "Command or tool-output reduction is described.",
+          "Deterministic extraction is candidate evidence, not official approval."
+        ]
+      },
+      "diagnostics": [],
+      "previousVersion": "v1.0.169",
+      "adapterProposal": {
+        "template": "review-required",
+        "manifest": null,
+        "diagnostics": [
+          "No reviewed declarative adapter manifest found. Interface claims and implementation require review; no CLI flags were guessed."
+        ]
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "codemem",
+      "entry": {
+        "id": "codemem",
+        "name": "codemem",
+        "summary": "A lightweight persistent-memory companion for OpenCode & Claude",
+        "category": "semantic-retrieval",
+        "tags": [],
+        "role": "direct",
+        "source": {
+          "repository": "kunickiaj/codemem",
+          "repositoryId": 1133829259,
+          "url": "https://github.com/kunickiaj/codemem",
+          "documentation": "https://codemem.sh/",
+          "licenseUrl": "https://github.com/kunickiaj/codemem/blob/main/LICENSE",
+          "readmeUrl": "https://github.com/kunickiaj/codemem/blob/main/README.md",
+          "readmeSha": "c4ff9ad5354e1b4a83604b90464566493e7718d5",
+          "forkOf": null
+        },
+        "license": {
+          "expression": "MIT",
+          "family": "open-source",
+          "notes": "License metadata describes the upstream project, not an audit or a change to Shrinkcage licensing."
+        },
+        "upstream": {
+          "version": "v0.49.1",
+          "releaseUrl": "https://github.com/kunickiaj/codemem/releases/tag/v0.49.1",
+          "releasedAt": "2026-11-15T20:36:18Z",
+          "pushedAt": "2026-11-30T17:45:34Z",
+          "checkedAt": "2026-11-30T19:14:52.056Z",
+          "archived": false,
+          "issues": 7,
+          "ci": "https://github.com/kunickiaj/codemem/actions/runs/46476865135",
+          "history": [
+            {
+              "version": "v0.50.0-beta.6",
+              "url": "https://github.com/kunickiaj/codemem/releases/tag/v0.50.0-beta.6",
+              "publishedAt": "2026-11-30T02:31:19Z"
+            },
+            {
+              "version": "v0.50.0-beta.5",
+              "url": "https://github.com/kunickiaj/codemem/releases/tag/v0.50.0-beta.5",
+              "publishedAt": "2026-11-28T20:58:23Z"
+            },
+            {
+              "version": "v0.50.0-beta.4",
+              "url": "https://github.com/kunickiaj/codemem/releases/tag/v0.50.0-beta.4",
+              "publishedAt": "2026-11-27T18:17:48Z"
+            },
+            {
+              "version": "v0.50.0-beta.3",
+              "url": "https://github.com/kunickiaj/codemem/releases/tag/v0.50.0-beta.3",
+              "publishedAt": "2026-11-27T02:40:07Z"
+            },
+            {
+              "version": "v0.50.0-beta.2",
+              "url": "https://github.com/kunickiaj/codemem/releases/tag/v0.50.0-beta.2",
+              "publishedAt": "2026-11-25T21:58:32Z"
+            }
+          ]
+        },
+        "packages": [
+          {
+            "registry": "npm",
+            "name": "codemem",
+            "version": "0.49.1",
+            "url": "https://www.npmjs.com/package/codemem",
+            "repositoryMatches": true,
+            "integrity": "sha512-SG+S+osECxKKRe6I+rkBZMLKhqQ7WOV5v2o2Sa+h2tHuQA23iQW/MvvlnMI0wl1x2JbBpdt4D8OTSAN+ZsBRLQ==",
+            "checkedAt": "2026-11-30T19:14:42.056Z"
+          }
+        ],
+        "compatibility": {
+          "agents": [
+            {
+              "id": "codex",
+              "support": "documented",
+              "notes": "Extracted from upstream README text; no local activation, account or version compatibility is implied."
+            },
+            {
+              "id": "claude",
+              "support": "documented",
+              "notes": "Extracted from upstream README text; no local activation, account or version compatibility is implied."
+            }
+          ],
+          "platforms": [
+            "darwin",
+            "linux",
+            "win32"
+          ],
+          "architectures": [],
+          "billing": {
+            "subscription": "unknown",
+            "api": "unknown"
+          },
+          "mechanisms": [
+            "mcp"
+          ],
+          "dependencies": [],
+          "conflicts": [],
+          "isolation": "unknown",
+          "requirements": [
+            "Review documented installation and permissions before local registration."
+          ],
+          "limitations": [
+            "Documented mentions are not independently tested client or platform support.",
+            "Billing and session isolation are unknown until a reviewed adapter validates them."
+          ]
+        },
+        "integration": {
+          "adapterId": null,
+          "capabilities": [
+            "catalog",
+            "guided-install"
+          ],
+          "executables": [],
+          "minVersion": null,
+          "maxMajor": null
+        },
+        "security": {
+          "permissions": [
+            "Not independently audited"
+          ],
+          "network": "Upstream network behavior requires review; discovery does not run its code.",
+          "warnings": [
+            "No executable, install script or candidate code was executed."
+          ],
+          "advisories": {
+            "state": "checked",
+            "count": 0,
+            "checkedAt": "2026-11-30T19:14:52.212Z",
+            "url": "https://github.com/kunickiaj/codemem/security/advisories"
+          },
+          "dependencyAudit": "not-performed"
+        },
+        "evidence": {
+          "references": [
+            {
+              "label": "Canonical repository metadata",
+              "url": "https://github.com/kunickiaj/codemem",
+              "kind": "repository",
+              "observedAt": "2026-11-30T19:14:51.693Z"
+            },
+            {
+              "label": "Upstream README",
+              "url": "https://github.com/kunickiaj/codemem/blob/main/README.md",
+              "kind": "documentation",
+              "observedAt": "2026-11-30T19:14:51.920Z"
+            },
+            {
+              "label": "npm package provenance: codemem",
+              "url": "https://www.npmjs.com/package/codemem",
+              "kind": "package",
+              "observedAt": "2026-11-30T19:14:42.056Z"
+            }
+          ],
+          "benchmarks": [
+            {
+              "kind": "not-measured",
+              "summary": "Discovery does not establish token savings, task quality or API expenditure improvements.",
+              "url": "https://codemem.sh/",
+              "methodology": "No task benchmark was executed.",
+              "limitations": [
+                "Do not infer savings from installation, popularity or an upstream description."
+              ]
+            }
+          ],
+          "gates": [
+            {
+              "id": 1,
+              "name": "Identity & provenance",
+              "status": "passed",
+              "method": "static-metadata",
+              "summary": "Canonical upstream identity, pinned documentation and license provenance are recorded. Package provenance is separate.",
+              "references": [
+                "https://github.com/kunickiaj/codemem",
+                "https://github.com/kunickiaj/codemem/blob/main/LICENSE"
+              ]
+            },
+            {
+              "id": 2,
+              "name": "Optimization relevance",
+              "status": "passed",
+              "method": "upstream-documentation",
+              "summary": "Direct optimization relevance is recorded; candidate classification still requires maintainer review.",
+              "references": [
+                "https://codemem.sh/"
+              ]
+            },
+            {
+              "id": 3,
+              "name": "Maintenance & reliability",
+              "status": "partial",
+              "method": "static-metadata",
+              "summary": "Release and activity observations are recorded. Issue counts and popularity do not prove responsiveness, safety or quality.",
+              "references": [
+                "https://github.com/kunickiaj/codemem"
+              ]
+            },
+            {
+              "id": 4,
+              "name": "Security & supply chain",
+              "status": "partial",
+              "method": "static-metadata",
+              "summary": "Static source, license and declared permissions checked. Advisory visibility is recorded; transitive dependencies and installation behavior have not been independently audited.",
+              "references": [
+                "https://github.com/kunickiaj/codemem"
+              ]
+            },
+            {
+              "id": 5,
+              "name": "Functional validation",
+              "status": "partial",
+              "method": "upstream-documentation",
+              "summary": "Documented interfaces only. No candidate executable or installer was run by discovery.",
+              "references": [
+                "https://codemem.sh/"
+              ]
+            },
+            {
+              "id": 6,
+              "name": "Compatibility",
+              "status": "partial",
+              "method": "upstream-documentation",
+              "summary": "Documented clients and platform restrictions are separate from local version checks, native login and session isolation. Unknown values are retained.",
+              "references": [
+                "https://codemem.sh/"
+              ]
+            },
+            {
+              "id": 7,
+              "name": "Optimization evidence",
+              "status": "partial",
+              "method": "upstream-documentation",
+              "summary": "Upstream resource claims are attributed and qualified. No cross-tool additive or independent causal savings claim is made.",
+              "references": [
+                "https://codemem.sh/"
+              ]
+            },
+            {
+              "id": 8,
+              "name": "Maintainer publication",
+              "status": "unavailable",
+              "method": "unavailable",
+              "summary": "Discovery cannot grant official approval. A documented maintainer review and repository publication are required.",
+              "references": [
+                "https://github.com/kunickiaj/codemem"
+              ]
+            }
+          ]
+        },
+        "trust": {
+          "state": "under_review",
+          "reviewedAt": null,
+          "reviewer": null,
+          "scope": "candidate",
+          "reviewedVersion": null,
+          "decision": "Automatically collected candidate; official publication requires maintainer review.",
+          "limitations": [
+            "Not approved by Shrinkcage."
+          ]
+        }
+      },
+      "discoveredAt": "2026-11-30T19:14:51.402Z",
+      "lastCheckedAt": "2026-11-30T19:14:51.402Z",
+      "sources": [
+        "scheduled-discovery"
+      ],
+      "classification": {
+        "category": "semantic-retrieval",
+        "confidence": "heuristic",
+        "reasons": [
+          "Code-aware navigation or retrieval is described.",
+          "Deterministic extraction is candidate evidence, not official approval."
+        ]
+      },
+      "diagnostics": [],
+      "previousVersion": "v0.47.3",
+      "adapterProposal": {
+        "template": "review-required",
+        "manifest": null,
+        "diagnostics": [
+          "No reviewed declarative adapter manifest found. Interface claims and implementation require review; no CLI flags were guessed."
+        ]
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "litellm",
+      "entry": {
+        "id": "litellm",
+        "name": "litellm",
+        "summary": "The fastest, litest AI Gateway. Rust core with Python SDK. Call 100+ LLM APIs in OpenAI (or native) format with cost tracking, guardrails, load balancing, and logging [Bedrock, Azure, OpenAI, Anthropic, OpenAI, VertexAI, vLLM, Nvidia NIM]",
+        "category": "model-routing",
+        "tags": [],
+        "role": "direct",
+        "source": {
+          "repository": "BerriAI/litellm",
+          "repositoryId": 671269505,
+          "url": "https://github.com/BerriAI/litellm",
+          "documentation": "https://docs.litellm.ai/docs/",
+          "licenseUrl": "https://github.com/BerriAI/litellm/blob/main/LICENSE",
+          "readmeUrl": "https://github.com/BerriAI/litellm/blob/main/README.md",
+          "readmeSha": "be4924e2674e1caa4e5d9bd578bde58a6253c4b7",
+          "forkOf": null
+        },
+        "license": {
+          "expression": "MIT core; separate enterprise terms",
+          "family": "mixed",
+          "notes": "Core and enterprise directories have different terms. Review the authoritative license; no upstream executable is redistributed here."
+        },
+        "upstream": {
+          "version": "v1.111.1",
+          "releaseUrl": "https://github.com/BerriAI/litellm/releases/tag/v1.111.1",
+          "releasedAt": "2026-11-29T00:04:20Z",
+          "pushedAt": "2026-11-30T19:12:20Z",
+          "checkedAt": "2026-11-30T19:14:53.315Z",
+          "archived": false,
+          "issues": 5644,
+          "ci": "https://github.com/BerriAI/litellm/actions/runs/46493041966",
+          "history": [
+            {
+              "version": "v1.113.0-dev.2",
+              "url": "https://github.com/BerriAI/litellm/releases/tag/v1.113.0-dev.2",
+              "publishedAt": "2026-11-28T18:33:03Z"
+            },
+            {
+              "version": "v1.112.0-rc.2",
+              "url": "https://github.com/BerriAI/litellm/releases/tag/v1.112.0-rc.2",
+              "publishedAt": "2026-11-29T01:38:09Z"
+            },
+            {
+              "version": "v1.111.1",
+              "url": "https://github.com/BerriAI/litellm/releases/tag/v1.111.1",
+              "publishedAt": "2026-11-29T00:04:20Z"
+            },
+            {
+              "version": "v1.108.21",
+              "url": "https://github.com/BerriAI/litellm/releases/tag/v1.108.21",
+              "publishedAt": "2026-11-28T22:10:07Z"
+            },
+            {
+              "version": "v1.108.20",
+              "url": "https://github.com/BerriAI/litellm/releases/tag/v1.108.20",
+              "publishedAt": "2026-11-27T21:37:18Z"
+            }
+          ]
+        },
+        "packages": [],
+        "compatibility": {
+          "agents": [
+            {
+              "id": "codex",
+              "support": "documented",
+              "notes": "Extracted from upstream README text; no local activation, account or version compatibility is implied."
+            },
+            {
+              "id": "claude",
+              "support": "documented",
+              "notes": "Extracted from upstream README text; no local activation, account or version compatibility is implied."
+            }
+          ],
+          "platforms": [],
+          "architectures": [],
+          "billing": {
+            "subscription": "unknown",
+            "api": "unknown"
+          },
+          "mechanisms": [
+            "mcp"
+          ],
+          "dependencies": [],
+          "conflicts": [],
+          "isolation": "unknown",
+          "requirements": [
+            "Review documented installation and permissions before local registration."
+          ],
+          "limitations": [
+            "Documented mentions are not independently tested client or platform support.",
+            "Billing and session isolation are unknown until a reviewed adapter validates them."
+          ]
+        },
+        "integration": {
+          "adapterId": null,
+          "capabilities": [
+            "catalog",
+            "guided-install"
+          ],
+          "executables": [],
+          "minVersion": null,
+          "maxMajor": null
+        },
+        "security": {
+          "permissions": [
+            "Not independently audited"
+          ],
+          "network": "Upstream network behavior requires review; discovery does not run its code.",
+          "warnings": [
+            "No executable, install script or candidate code was executed."
+          ],
+          "advisories": {
+            "state": "checked",
+            "count": 30,
+            "checkedAt": "2026-11-30T19:14:53.996Z",
+            "url": "https://github.com/BerriAI/litellm/security/advisories"
+          },
+          "dependencyAudit": "not-performed"
+        },
+        "evidence": {
+          "references": [
+            {
+              "label": "Canonical repository metadata",
+              "url": "https://github.com/BerriAI/litellm",
+              "kind": "repository",
+              "observedAt": "2026-11-30T19:14:52.981Z"
+            },
+            {
+              "label": "Upstream README",
+              "url": "https://github.com/BerriAI/litellm/blob/main/README.md",
+              "kind": "documentation",
+              "observedAt": "2026-11-30T19:14:53.242Z"
+            }
+          ],
+          "benchmarks": [
+            {
+              "kind": "not-measured",
+              "summary": "Discovery does not establish token savings, task quality or API expenditure improvements.",
+              "url": "https://docs.litellm.ai/docs/",
+              "methodology": "No task benchmark was executed.",
+              "limitations": [
+                "Do not infer savings from installation, popularity or an upstream description."
+              ]
+            }
+          ],
+          "gates": [
+            {
+              "id": 1,
+              "name": "Identity & provenance",
+              "status": "passed",
+              "method": "static-metadata",
+              "summary": "Canonical upstream identity, pinned documentation and license provenance are recorded. Package provenance is separate.",
+              "references": [
+                "https://github.com/BerriAI/litellm",
+                "https://github.com/BerriAI/litellm/blob/main/LICENSE"
+              ]
+            },
+            {
+              "id": 2,
+              "name": "Optimization relevance",
+              "status": "passed",
+              "method": "upstream-documentation",
+              "summary": "Direct optimization relevance is recorded; candidate classification still requires maintainer review.",
+              "references": [
+                "https://docs.litellm.ai/docs/"
+              ]
+            },
+            {
+              "id": 3,
+              "name": "Maintenance & reliability",
+              "status": "partial",
+              "method": "static-metadata",
+              "summary": "Release and activity observations are recorded. Issue counts and popularity do not prove responsiveness, safety or quality.",
+              "references": [
+                "https://github.com/BerriAI/litellm"
+              ]
+            },
+            {
+              "id": 4,
+              "name": "Security & supply chain",
+              "status": "partial",
+              "method": "static-metadata",
+              "summary": "Static source, license and declared permissions checked. Advisory visibility is recorded; transitive dependencies and installation behavior have not been independently audited.",
+              "references": [
+                "https://github.com/BerriAI/litellm"
+              ]
+            },
+            {
+              "id": 5,
+              "name": "Functional validation",
+              "status": "partial",
+              "method": "upstream-documentation",
+              "summary": "Documented interfaces only. No candidate executable or installer was run by discovery.",
+              "references": [
+                "https://docs.litellm.ai/docs/"
+              ]
+            },
+            {
+              "id": 6,
+              "name": "Compatibility",
+              "status": "partial",
+              "method": "upstream-documentation",
+              "summary": "Documented clients and platform restrictions are separate from local version checks, native login and session isolation. Unknown values are retained.",
+              "references": [
+                "https://docs.litellm.ai/docs/"
+              ]
+            },
+            {
+              "id": 7,
+              "name": "Optimization evidence",
+              "status": "partial",
+              "method": "upstream-documentation",
+              "summary": "Upstream resource claims are attributed and qualified. No cross-tool additive or independent causal savings claim is made.",
+              "references": [
+                "https://docs.litellm.ai/docs/"
+              ]
+            },
+            {
+              "id": 8,
+              "name": "Maintainer publication",
+              "status": "unavailable",
+              "method": "unavailable",
+              "summary": "Discovery cannot grant official approval. A documented maintainer review and repository publication are required.",
+              "references": [
+                "https://github.com/BerriAI/litellm"
+              ]
+            }
+          ]
+        },
+        "trust": {
+          "state": "under_review",
+          "reviewedAt": null,
+          "reviewer": null,
+          "scope": "candidate",
+          "reviewedVersion": null,
+          "decision": "Automatically collected candidate; official publication requires maintainer review.",
+          "limitations": [
+            "Not approved by Shrinkcage."
+          ]
+        }
+      },
+      "discoveredAt": "2026-11-30T19:14:52.635Z",
+      "lastCheckedAt": "2026-11-30T19:14:52.635Z",
+      "sources": [
+        "scheduled-discovery"
+      ],
+      "classification": {
+        "category": "model-routing",
+        "confidence": "heuristic",
+        "reasons": [
+          "API routing or model gateway control is described.",
+          "Deterministic extraction is candidate evidence, not official approval."
+        ]
+      },
+      "diagnostics": [],
+      "previousVersion": "v1.106.6",
+      "adapterProposal": {
+        "template": "review-required",
+        "manifest": null,
+        "diagnostics": [
+          "No reviewed declarative adapter manifest found. Interface claims and implementation require review; no CLI flags were guessed."
+        ]
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "repo-e3ab12080ede9142",
+      "entry": {
+        "id": "repo-e3ab12080ede9142",
+        "name": "tare",
+        "summary": "Lossless-by-default context compression for LLM coding agents — proxy, library, CLI, and MCP server. Local-first, cache-correct, reversible.",
+        "category": "output-optimization",
+        "tags": [],
+        "role": "direct",
+        "source": {
+          "repository": "mstuart/tare",
+          "repositoryId": 1276561100,
+          "url": "https://github.com/mstuart/tare",
+          "documentation": "https://github.com/mstuart/tare#readme",
+          "licenseUrl": "https://github.com/mstuart/tare/blob/main/LICENSE",
+          "readmeUrl": "https://github.com/mstuart/tare/blob/main/README.md",
+          "readmeSha": "185ebf640a7b1320ac50b7446e293542d06a39e2",
+          "forkOf": null
+        },
+        "license": {
+          "expression": "MIT",
+          "family": "open-source",
+          "notes": "License metadata describes the upstream project, not an audit or a change to Shrinkcage licensing."
+        },
+        "upstream": {
+          "version": "v0.2.0",
+          "releaseUrl": "https://github.com/mstuart/tare/releases/tag/v0.2.0",
+          "releasedAt": "2026-07-01T23:36:25Z",
+          "pushedAt": "2026-11-30T17:44:29Z",
+          "checkedAt": "2026-11-30T19:14:54.894Z",
+          "archived": false,
+          "issues": 3,
+          "ci": "https://github.com/mstuart/tare/actions/runs/46476661118",
+          "history": [
+            {
+              "version": "v0.2.0",
+              "url": "https://github.com/mstuart/tare/releases/tag/v0.2.0",
+              "publishedAt": "2026-07-01T23:36:25Z"
+            },
+            {
+              "version": "v0.1.0",
+              "url": "https://github.com/mstuart/tare/releases/tag/v0.1.0",
+              "publishedAt": "2026-06-29T16:15:44Z"
+            }
+          ]
+        },
+        "packages": [],
+        "compatibility": {
+          "agents": [
+            {
+              "id": "codex",
+              "support": "documented",
+              "notes": "Extracted from upstream README text; no local activation, account or version compatibility is implied."
+            },
+            {
+              "id": "claude",
+              "support": "documented",
+              "notes": "Extracted from upstream README text; no local activation, account or version compatibility is implied."
+            }
+          ],
+          "platforms": [],
+          "architectures": [],
+          "billing": {
+            "subscription": "unknown",
+            "api": "unknown"
+          },
+          "mechanisms": [
+            "mcp"
+          ],
+          "dependencies": [],
+          "conflicts": [],
+          "isolation": "unknown",
+          "requirements": [
+            "Review documented installation and permissions before local registration."
+          ],
+          "limitations": [
+            "Documented mentions are not independently tested client or platform support.",
+            "Billing and session isolation are unknown until a reviewed adapter validates them."
+          ]
+        },
+        "integration": {
+          "adapterId": null,
+          "capabilities": [
+            "catalog",
+            "guided-install"
+          ],
+          "executables": [],
+          "minVersion": null,
+          "maxMajor": null
+        },
+        "security": {
+          "permissions": [
+            "Not independently audited"
+          ],
+          "network": "Upstream network behavior requires review; discovery does not run its code.",
+          "warnings": [
+            "No executable, install script or candidate code was executed."
+          ],
+          "advisories": {
+            "state": "checked",
+            "count": 0,
+            "checkedAt": "2026-11-30T19:14:55.158Z",
+            "url": "https://github.com/mstuart/tare/security/advisories"
+          },
+          "dependencyAudit": "not-performed"
+        },
+        "evidence": {
+          "references": [
+            {
+              "label": "Canonical repository metadata",
+              "url": "https://github.com/mstuart/tare",
+              "kind": "repository",
+              "observedAt": "2026-11-30T19:14:54.544Z"
+            },
+            {
+              "label": "Upstream README",
+              "url": "https://github.com/mstuart/tare/blob/main/README.md",
+              "kind": "documentation",
+              "observedAt": "2026-11-30T19:14:54.762Z"
+            }
+          ],
+          "benchmarks": [
+            {
+              "kind": "not-measured",
+              "summary": "Discovery does not establish token savings, task quality or API expenditure improvements.",
+              "url": "https://github.com/mstuart/tare#readme",
+              "methodology": "No task benchmark was executed.",
+              "limitations": [
+                "Do not infer savings from installation, popularity or an upstream description."
+              ]
+            }
+          ],
+          "gates": [
+            {
+              "id": 1,
+              "name": "Identity & provenance",
+              "status": "passed",
+              "method": "static-metadata",
+              "summary": "Canonical upstream identity, pinned documentation and license provenance are recorded. Package provenance is separate.",
+              "references": [
+                "https://github.com/mstuart/tare",
+                "https://github.com/mstuart/tare/blob/main/LICENSE"
+              ]
+            },
+            {
+              "id": 2,
+              "name": "Optimization relevance",
+              "status": "passed",
+              "method": "upstream-documentation",
+              "summary": "Direct optimization relevance is recorded; candidate classification still requires maintainer review.",
+              "references": [
+                "https://github.com/mstuart/tare#readme"
+              ]
+            },
+            {
+              "id": 3,
+              "name": "Maintenance & reliability",
+              "status": "partial",
+              "method": "static-metadata",
+              "summary": "Release and activity observations are recorded. Issue counts and popularity do not prove responsiveness, safety or quality.",
+              "references": [
+                "https://github.com/mstuart/tare"
+              ]
+            },
+            {
+              "id": 4,
+              "name": "Security & supply chain",
+              "status": "partial",
+              "method": "static-metadata",
+              "summary": "Static source, license and declared permissions checked. Advisory visibility is recorded; transitive dependencies and installation behavior have not been independently audited.",
+              "references": [
+                "https://github.com/mstuart/tare"
+              ]
+            },
+            {
+              "id": 5,
+              "name": "Functional validation",
+              "status": "partial",
+              "method": "upstream-documentation",
+              "summary": "Documented interfaces only. No candidate executable or installer was run by discovery.",
+              "references": [
+                "https://github.com/mstuart/tare#readme"
+              ]
+            },
+            {
+              "id": 6,
+              "name": "Compatibility",
+              "status": "partial",
+              "method": "upstream-documentation",
+              "summary": "Documented clients and platform restrictions are separate from local version checks, native login and session isolation. Unknown values are retained.",
+              "references": [
+                "https://github.com/mstuart/tare#readme"
+              ]
+            },
+            {
+              "id": 7,
+              "name": "Optimization evidence",
+              "status": "partial",
+              "method": "upstream-documentation",
+              "summary": "Upstream resource claims are attributed and qualified. No cross-tool additive or independent causal savings claim is made.",
+              "references": [
+                "https://github.com/mstuart/tare#readme"
+              ]
+            },
+            {
+              "id": 8,
+              "name": "Maintainer publication",
+              "status": "unavailable",
+              "method": "unavailable",
+              "summary": "Discovery cannot grant official approval. A documented maintainer review and repository publication are required.",
+              "references": [
+                "https://github.com/mstuart/tare"
+              ]
+            }
+          ]
+        },
+        "trust": {
+          "state": "under_review",
+          "reviewedAt": null,
+          "reviewer": null,
+          "scope": "candidate",
+          "reviewedVersion": null,
+          "decision": "Automatically collected candidate; official publication requires maintainer review.",
+          "limitations": [
+            "Not approved by Shrinkcage."
+          ]
+        }
+      },
+      "discoveredAt": "2026-11-30T19:14:54.257Z",
+      "lastCheckedAt": "2026-11-30T19:14:54.257Z",
+      "sources": [
+        "scheduled-discovery"
+      ],
+      "classification": {
+        "category": "output-optimization",
+        "confidence": "heuristic",
+        "reasons": [
+          "Command or tool-output reduction is described.",
+          "Deterministic extraction is candidate evidence, not official approval."
+        ]
+      },
+      "diagnostics": [],
+      "previousVersion": null,
+      "adapterProposal": {
+        "template": "review-required",
+        "manifest": null,
+        "diagnostics": [
+          "No reviewed declarative adapter manifest found. Interface claims and implementation require review; no CLI flags were guessed."
+        ]
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "repo-7c0e38b5fa7c5803",
+      "entry": {
+        "id": "repo-7c0e38b5fa7c5803",
+        "name": "Context-Engineering",
+        "summary": "A hands-on collection of Jupyter notebooks exploring Context Engineering concepts, including RAG, memory management, context compression, MCP, tool calling, KV caching, and context optimization for building efficient LLM-powered applications.",
+        "category": "output-optimization",
+        "tags": [],
+        "role": "direct",
+        "source": {
+          "repository": "swarali-svk/Context-Engineering",
+          "repositoryId": 1478141979,
+          "url": "https://github.com/swarali-svk/Context-Engineering",
+          "documentation": "https://github.com/swarali-svk/Context-Engineering#readme",
+          "licenseUrl": "https://github.com/swarali-svk/Context-Engineering/blob/main/LICENSE",
+          "readmeUrl": "https://github.com/swarali-svk/Context-Engineering/blob/main/README.md",
+          "readmeSha": "ccedff0aef6bbff547de7281b8bcec81ea91ad4c",
+          "forkOf": null
+        },
+        "license": {
+          "expression": "Unknown",
+          "family": "unknown",
+          "notes": "License could not be established. Maintainer review is required before admission."
+        },
+        "upstream": {
+          "version": null,
+          "releaseUrl": null,
+          "releasedAt": null,
+          "pushedAt": "2026-11-30T16:44:54Z",
+          "checkedAt": "2026-11-30T19:14:55.910Z",
+          "archived": false,
+          "issues": 0,
+          "ci": null,
+          "history": []
+        },
+        "packages": [],
+        "compatibility": {
+          "agents": [
+            {
+              "id": "codex",
+              "support": "unknown",
+              "notes": "Extracted from upstream README text; no local activation, account or version compatibility is implied."
+            },
+            {
+              "id": "claude",
+              "support": "unknown",
+              "notes": "Extracted from upstream README text; no local activation, account or version compatibility is implied."
+            }
+          ],
+          "platforms": [],
+          "architectures": [],
+          "billing": {
+            "subscription": "unknown",
+            "api": "unknown"
+          },
+          "mechanisms": [
+            "mcp"
+          ],
+          "dependencies": [],
+          "conflicts": [],
+          "isolation": "unknown",
+          "requirements": [
+            "Review documented installation and permissions before local registration."
+          ],
+          "limitations": [
+            "Documented mentions are not independently tested client or platform support.",
+            "Billing and session isolation are unknown until a reviewed adapter validates them."
+          ]
+        },
+        "integration": {
+          "adapterId": null,
+          "capabilities": [
+            "catalog",
+            "guided-install"
+          ],
+          "executables": [],
+          "minVersion": null,
+          "maxMajor": null
+        },
+        "security": {
+          "permissions": [
+            "Not independently audited"
+          ],
+          "network": "Upstream network behavior requires review; discovery does not run its code.",
+          "warnings": [
+            "No executable, install script or candidate code was executed."
+          ],
+          "advisories": {
+            "state": "checked",
+            "count": 0,
+            "checkedAt": "2026-11-30T19:14:56.331Z",
+            "url": "https://github.com/swarali-svk/Context-Engineering/security/advisories"
+          },
+          "dependencyAudit": "not-performed"
+        },
+        "evidence": {
+          "references": [
+            {
+              "label": "Canonical repository metadata",
+              "url": "https://github.com/swarali-svk/Context-Engineering",
+              "kind": "repository",
+              "observedAt": "2026-11-30T19:14:55.910Z"
+            },
+            {
+              "label": "Upstream README",
+              "url": "https://github.com/swarali-svk/Context-Engineering/blob/main/README.md",
+              "kind": "documentation",
+              "observedAt": "2026-11-30T19:14:56.123Z"
+            }
+          ],
+          "benchmarks": [
+            {
+              "kind": "not-measured",
+              "summary": "Discovery does not establish token savings, task quality or API expenditure improvements.",
+              "url": "https://github.com/swarali-svk/Context-Engineering#readme",
+              "methodology": "No task benchmark was executed.",
+              "limitations": [
+                "Do not infer savings from installation, popularity or an upstream description."
+              ]
+            }
+          ],
+          "gates": [
+            {
+              "id": 1,
+              "name": "Identity & provenance",
+              "status": "failed",
+              "method": "static-metadata",
+              "summary": "Canonical identity, non-fork provenance, pinned README or understood license is missing.",
+              "references": [
+                "https://github.com/swarali-svk/Context-Engineering",
+                "https://github.com/swarali-svk/Context-Engineering/blob/main/LICENSE"
+              ]
+            },
+            {
+              "id": 2,
+              "name": "Optimization relevance",
+              "status": "passed",
+              "method": "upstream-documentation",
+              "summary": "Direct optimization relevance is recorded; candidate classification still requires maintainer review.",
+              "references": [
+                "https://github.com/swarali-svk/Context-Engineering#readme"
+              ]
+            },
+            {
+              "id": 3,
+              "name": "Maintenance & reliability",
+              "status": "partial",
+              "method": "static-metadata",
+              "summary": "Release and activity observations are recorded. Issue counts and popularity do not prove responsiveness, safety or quality.",
+              "references": [
+                "https://github.com/swarali-svk/Context-Engineering"
+              ]
+            },
+            {
+              "id": 4,
+              "name": "Security & supply chain",
+              "status": "partial",
+              "method": "static-metadata",
+              "summary": "Static source, license and declared permissions checked. Advisory visibility is recorded; transitive dependencies and installation behavior have not been independently audited.",
+              "references": [
+                "https://github.com/swarali-svk/Context-Engineering"
+              ]
+            },
+            {
+              "id": 5,
+              "name": "Functional validation",
+              "status": "partial",
+              "method": "upstream-documentation",
+              "summary": "Documented interfaces only. No candidate executable or installer was run by discovery.",
+              "references": [
+                "https://github.com/swarali-svk/Context-Engineering#readme"
+              ]
+            },
+            {
+              "id": 6,
+              "name": "Compatibility",
+              "status": "partial",
+              "method": "upstream-documentation",
+              "summary": "Documented clients and platform restrictions are separate from local version checks, native login and session isolation. Unknown values are retained.",
+              "references": [
+                "https://github.com/swarali-svk/Context-Engineering#readme"
+              ]
+            },
+            {
+              "id": 7,
+              "name": "Optimization evidence",
+              "status": "partial",
+              "method": "upstream-documentation",
+              "summary": "Upstream resource claims are attributed and qualified. No cross-tool additive or independent causal savings claim is made.",
+              "references": [
+                "https://github.com/swarali-svk/Context-Engineering#readme"
+              ]
+            },
+            {
+              "id": 8,
+              "name": "Maintainer publication",
+              "status": "unavailable",
+              "method": "unavailable",
+              "summary": "Discovery cannot grant official approval. A documented maintainer review and repository publication are required.",
+              "references": [
+                "https://github.com/swarali-svk/Context-Engineering"
+              ]
+            }
+          ]
+        },
+        "trust": {
+          "state": "rejected",
+          "reviewedAt": null,
+          "reviewer": null,
+          "scope": "candidate",
+          "reviewedVersion": null,
+          "decision": "Automatically collected candidate; official publication requires maintainer review.",
+          "limitations": [
+            "Not approved by Shrinkcage."
+          ]
+        }
+      },
+      "discoveredAt": "2026-11-30T19:14:55.603Z",
+      "lastCheckedAt": "2026-11-30T19:14:55.603Z",
+      "sources": [
+        "scheduled-discovery"
+      ],
+      "classification": {
+        "category": "output-optimization",
+        "confidence": "heuristic",
+        "reasons": [
+          "Command or tool-output reduction is described.",
+          "Deterministic extraction is candidate evidence, not official approval."
+        ]
+      },
+      "diagnostics": [],
+      "previousVersion": null,
+      "adapterProposal": {
+        "template": "review-required",
+        "manifest": null,
+        "diagnostics": [
+          "No reviewed declarative adapter manifest found. Interface claims and implementation require review; no CLI flags were guessed."
+        ]
+      }
     }
   ]
 }
