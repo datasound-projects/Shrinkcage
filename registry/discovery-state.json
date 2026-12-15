@@ -1,6 +1,55 @@
 {
   "schemaVersion": 1,
-  "lastSuccessfulAt": null,
-  "queryCursor": 0,
-  "repositories": []
+  "lastSuccessfulAt": "2026-12-15T01:46:02.877Z",
+  "queryCursor": 1,
+  "repositories": [
+    {
+      "id": 1129940957,
+      "repository": "headroomlabs-ai/headroom",
+      "version": "v0.46.0",
+      "checkedAt": "2026-12-15T01:45:50.170Z",
+      "pushedAt": "2026-12-15T01:44:42Z",
+      "archived": false
+    },
+    {
+      "id": 1139971460,
+      "repository": "rtk-ai/rtk",
+      "version": "v1.3.0",
+      "checkedAt": "2026-12-15T01:45:50.540Z",
+      "pushedAt": "2026-12-14T21:56:38Z",
+      "archived": false
+    },
+    {
+      "id": 953683578,
+      "repository": "oraios/serena",
+      "version": "v2.1.0",
+      "checkedAt": "2026-12-15T01:45:50.844Z",
+      "pushedAt": "2026-12-14T21:40:42Z",
+      "archived": false
+    },
+    {
+      "id": 1164477708,
+      "repository": "mksglu/context-mode",
+      "version": "v2.2.20",
+      "checkedAt": "2026-12-15T01:45:51.174Z",
+      "pushedAt": "2026-12-14T21:35:21Z",
+      "archived": false
+    },
+    {
+      "id": 1133829259,
+      "repository": "kunickiaj/codemem",
+      "version": "v0.51.0",
+      "checkedAt": "2026-12-15T01:45:51.557Z",
+      "pushedAt": "2026-12-15T00:50:10Z",
+      "archived": false
+    },
+    {
+      "id": 671269505,
+      "repository": "BerriAI/litellm",
+      "version": "v1.113.4",
+      "checkedAt": "2026-12-15T01:45:51.938Z",
+      "pushedAt": "2026-12-15T01:45:32Z",
+      "archived": false
+    }
+  ]
 }
